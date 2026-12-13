@@ -1,0 +1,20 @@
+{
+  "name": "pokerkit",
+  "package": "pokerkit",
+  "version": "1.0.0",
+  "title": "مكتبة pokerkit للغة APL",
+  "description": "مكتبة pokerkit للغة APL. كلمات عربية للغة APL تلف حزمة pokerkit.",
+  "entry": "pokerkit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pokerkit"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pokerkit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pokerkit"
+}
